@@ -7,6 +7,14 @@ Tested on a physical Android device.
 Compatibility with all supported Android versions
 has not yet been verified.
 
+## Download
+
+[Download Save to Vault v1.2](https://github.com/aleksandardanailov/save-to-vault/releases/tag/v1.2)
+
+- Android 8.0 or newer (declared minimum)
+- Free and open source
+- No ads, registration or Internet permission
+
 ## Features
 - Quick Save sends a shared HTTP(S) link to the Inbox category.
 - Save with Details lets you specify a title, category and description.

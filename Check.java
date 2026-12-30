@@ -1,4 +1,4 @@
-package local.bookmarks.linkpocket;
+package io.github.aleksandardanailov.savetovault;
 import java.io.*;
 import java.time.*;
 public class Check {

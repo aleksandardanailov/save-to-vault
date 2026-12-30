@@ -38,8 +38,8 @@ Supply STORE_PASS securely as an environment variable (never commit passwords or
 
 ### JVM-only tests
     javac -encoding UTF-8 -d checks Note.java Catalog.java Test.java Check.java
-    java -cp checks local.bookmarks.linkpocket.Test
-    java -cp checks local.bookmarks.linkpocket.Check
+    java -cp checks io.github.aleksandardanailov.savetovault.Test
+    java -cp checks io.github.aleksandardanailov.savetovault.Check
 
 These test note formatting and duplicate comparisons, not Android folder access, UI, installation or upgrade.
 

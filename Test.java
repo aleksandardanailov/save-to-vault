@@ -1,4 +1,4 @@
-package local.bookmarks.linkpocket;
+package io.github.aleksandardanailov.savetovault;
 import java.time.*;
 public class Test {
  public static void main(String[] args){

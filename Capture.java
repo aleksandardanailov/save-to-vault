@@ -1,4 +1,4 @@
-package local.bookmarks.linkpocket;
+package io.github.aleksandardanailov.savetovault;
 import android.app.*;
 import android.content.*;
 import android.os.*;

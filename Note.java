@@ -1,4 +1,4 @@
-package local.bookmarks.linkpocket;
+package io.github.aleksandardanailov.savetovault;
 import java.net.URI;
 import java.util.*;
 import java.util.regex.*;

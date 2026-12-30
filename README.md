@@ -27,6 +27,16 @@ The app reads opening YAML-style metadata in readable Markdown files directly in
 ## Compatibility
 Android 8.0 (API 26) or later is the declared minimum; target API 35. Actual compatibility across devices must be tested. The app creates Markdown notes with bookmark/idea metadata; Obsidian templates, Bases, sync and custom folder organization are set up separately. It requests the home screen after a successful save, not a configurable launcher.
 
+## Screenshots
+
+| Quick Save | Duplicate Detection | New Idea |
+| :---: | :---: | :---: |
+| ![Quick Save](screenshots/Saving_Link.jpg) | ![Duplicate Detection](screenshots/Already_Saved.jpg) | ![New Idea](screenshots/New_Idea.jpg) |
+
+| Home Screen | Custom Categories | Obsidian Integration |
+| :---: | :---: | :---: |
+| ![Home Screen](screenshots/Homepage.jpg) | ![Custom Categories](screenshots/New_Category.jpg) | ![Obsidian Integration](screenshots/Obsidian_Markdown.jpg) |
+
 ## Privacy
 See [PRIVACY.md](PRIVACY.md). No Internet permission, analytics SDK or third-party runtime libraries are declared/included in this source. Settings and remembered categories are stored on-device.
 

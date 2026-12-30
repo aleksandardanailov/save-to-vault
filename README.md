@@ -2,7 +2,10 @@
 
 Save web links and quick ideas directly into a Markdown folder, including an Obsidian vault, via the Android share menu. This independent project is not affiliated with or endorsed by Obsidian.
 
-**Status:** v1.2 release candidate. Build and automated checks do not replace testing on physical Android devices. Keep a backup of your notes.
+**Status:** v1.2 — initial public release.
+Tested on a physical Android device.
+Compatibility with all supported Android versions
+has not yet been verified.
 
 ## Features
 - Quick Save sends a shared HTTP(S) link to the Inbox category.
